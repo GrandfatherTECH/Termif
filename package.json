@@ -19,6 +19,7 @@
     "tauri:build:windows": "tauri build --ci --bundles msi,nsis",
     "tauri:build:macos": "tauri build --ci --bundles dmg,app",
     "tauri:build:linux": "tauri build --ci --bundles deb,appimage",
+    "tauri:build:linux-native": "tauri build --no-bundle",
     "icons:check": "node scripts/check-icon.mjs",
     "site:dev": "node scripts/site-dev-server.mjs"
   },
